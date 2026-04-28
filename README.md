@@ -616,7 +616,3 @@ Selamat! Anda sudah mempelajari:
 Semoga berhasil dan selamat membuat game Roblox pertama Anda! 🎮✨
 
 ---
-
-*Panduan ini ditulis khusus untuk pemula. Jika ada yang kurang jelas, jangan ragu untuk bertanya atau lihat documentation resmi Roblox.*
-
-**Versi**: 1.0 | **Last Updated**: 2026
